@@ -1,0 +1,15 @@
+[package]
+name = "anothersubatomo/quark"
+version = "1.0.0"
+description = "Simplest atomic reactive state manager."
+license = "MPL-2.0"
+authors = ["AnotherSubatomo"]
+
+registry = "https://github.com/UpliftGames/wally-index"
+repository = "https://github.com/anothersubatomo/quark"
+realm = "shared"
+
+exclude = ["**"]
+include = ["quark.luau", "wally.lock", "wally.toml"]
+
+[dependencies]
